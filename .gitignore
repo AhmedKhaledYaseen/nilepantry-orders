@@ -1,0 +1,15 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary capture / build scratch files
+*.tmp
+*.log
+node_modules/
+__pycache__/
+*.pyc
