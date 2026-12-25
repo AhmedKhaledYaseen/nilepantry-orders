@@ -1,0 +1,21 @@
+=== A Record Lookup: nslookup -type=A jsonplaceholder.typicode.com ===
+Non-authoritative answer:
+
+Server:  h188a
+Address:  fe80::1
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  172.67.167.151
+	  104.21.59.19
+
+
+=== AAAA Record Lookup: nslookup -type=AAAA jsonplaceholder.typicode.com ===
+Non-authoritative answer:
+
+Server:  h188a
+Address:  fe80::1
+
+Name:    jsonplaceholder.typicode.com
+Addresses:  2606:4700:3037::ac43:a797
+	  2606:4700:3033::6815:3b13
+
