@@ -1,0 +1,26 @@
+# Command: curl --http3-only -i https://jsonplaceholder.typicode.com/todos/9999
+HTTP/3 404 
+access-control-allow-credentials: true
+cache-control: max-age=43200
+content-type: application/json; charset=utf-8
+date: Fri, 25 Dec 2026 18:44:45 GMT
+etag: W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"
+expires: -1
+pragma: no-cache
+vary: Origin, Accept-Encoding
+x-content-type-options: nosniff
+x-powered-by: Express
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1798205948
+server-timing: cfExtPri
+priority: u=3,i=?0
+cf-cache-status: HIT
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6JM7Mc9q1r1HwV%2BhPVrQ%2BBy3ERU3PnimbwJ8hdswnQ1%2Flx3wCDDOc3WZ2Y%2BYEnOd8tLPW9q%2FXCjo8hDGpdc%2Fo9H7abCmfJfZwRIO8Ai5dwnFFcaICbqlXSgHArVO%2BJobwr07H2xTH6nAgf4WEbbz"}]}
+cf-ray: a6f9ffb82b00edda-MXP
+alt-svc: h3=":443"; ma=86400
+content-length: 2
+
+{}

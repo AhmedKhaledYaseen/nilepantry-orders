@@ -1,0 +1,9 @@
+# Command: curl --http3-only -s -o NUL -w "time_namelookup: %{time_namelookup}s\ntime_connect: %{time_connect}s\ntime_appconnect: %{time_appconnect}s\ntime_starttransfer: %{time_starttransfer}s\ntime_total: %{time_total}s\nhttp_code: %{http_code}\nhttp_version: %{http_version}\nremote_ip: %{remote_ip}\n" https://jsonplaceholder.typicode.com/users/1
+time_namelookup: 0.130813s
+time_connect: 0.195218s
+time_appconnect: 0.201190s
+time_starttransfer: 0.289415s
+time_total: 0.289633s
+http_code: 200
+http_version: 3
+remote_ip: 172.67.167.151

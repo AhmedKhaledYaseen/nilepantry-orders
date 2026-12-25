@@ -1,0 +1,119 @@
+# Command: curl --http3-only -v https://jsonplaceholder.typicode.com/users/1
+* Host jsonplaceholder.typicode.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 172.67.167.151, 104.21.59.19
+*   Trying 172.67.167.151:443...
+* SSL Trust Anchors:
+*   Native: Windows System Stores ROOT+CA
+*   Trying 104.21.59.19:443...
+* SSL Trust Anchors:
+*   Native: Windows System Stores ROOT+CA
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / [blank] / UNDEF
+* Server certificate:
+*   subject: CN=typicode.com
+*   start date: Nov 25 02:55:20 2026 GMT
+*   expire date: Feb 23 03:53:50 2027 GMT
+*   issuer: C=US; O=Google Trust Services; CN=WE1
+*   Certificate level 0: Public key type ? (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+*   Certificate level 1: Public key type ? (256/128 Bits/secBits), signed using ecdsa-with-SHA384
+*   Certificate level 2: Public key type ? (384/192 Bits/secBits), signed using sha256WithRSAEncryption
+*   Certificate level 3: Public key type ? (2048/112 Bits/secBits), signed using sha1WithRSAEncryption
+*   subjectAltName: "jsonplaceholder.typicode.com" matches cert's "*.typicode.com"
+* OpenSSL verify result: 0
+* SSL certificate verified via OpenSSL.
+* Established connection to jsonplaceholder.typicode.com (104.21.59.19 port 443) from 192.168.1.16 port 53978 
+* [HTTP/3] [0] OPENED stream for https://jsonplaceholder.typicode.com/users/1
+* [HTTP/3] [0] [:method: GET]
+* [HTTP/3] [0] [:scheme: https]
+* [HTTP/3] [0] [:authority: jsonplaceholder.typicode.com]
+* [HTTP/3] [0] [:path: /users/1]
+* [HTTP/3] [0] [user-agent: curl/8.24.0]
+* [HTTP/3] [0] [accept: */*]
+> GET /users/1 HTTP/3
+
+> Host: jsonplaceholder.typicode.com
+
+> User-Agent: curl/8.24.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/3 200 
+
+< access-control-allow-credentials: true
+
+< cache-control: max-age=43200
+
+< content-type: application/json; charset=utf-8
+
+< date: Fri, 25 Dec 2026 18:44:44 GMT
+
+< etag: W/"1fd-+2Y3G3w049iSZtw5t1mzSnunngE"
+
+< expires: -1
+
+< pragma: no-cache
+
+< vary: Origin, Accept-Encoding
+
+< x-content-type-options: nosniff
+
+< x-powered-by: Express
+
+< x-ratelimit-limit: 3600000
+
+< x-ratelimit-remaining: 3599999
+
+< x-ratelimit-reset: 1790812826
+
+< server-timing: cfExtPri
+
+< age: 16750
+
+< accept-ranges: bytes
+
+< cf-cache-status: HIT
+
+< server: cloudflare
+
+< priority: u=3,i=?0
+
+< report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=7rLA3jz9gflWDlalrsVl5dV6y91UxvAAPFc%2F1fp0vgAwgUYF%2FpwF%2FNNMU7OvoInGLckIee3sWvTc8QItBqAURtxleB5ZT0hhDGa6BD%2BZYhe5cfnbp1AO5Ab7fo3uJxoIGnBVjQtIluqph52qyD0l"}]}
+
+< nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+
+< cf-ray: a6f9ffb0ab4dedd0-MXP
+
+< alt-svc: h3=":443"; ma=86400
+
+< content-length: 509
+
+< 
+
+{ [509 bytes data]
+* Connection #0 to host jsonplaceholder.typicode.com:443 left intact
+{
+  "id": 1,
+  "name": "Leanne Graham",
+  "username": "Bret",
+  "email": "Sincere@april.biz",
+  "address": {
+    "street": "Kulas Light",
+    "suite": "Apt. 556",
+    "city": "Gwenborough",
+    "zipcode": "92998-3874",
+    "geo": {
+      "lat": "-37.3159",
+      "lng": "81.1496"
+    }
+  },
+  "phone": "1-770-736-8031 x56442",
+  "website": "hildegard.org",
+  "company": {
+    "name": "Romaguera-Crona",
+    "catchPhrase": "Multi-layered client-server neural-net",
+    "bs": "harness real-time e-markets"
+  }
+}
