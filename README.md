@@ -33,4 +33,4 @@ nilepantry-orders/
 
 ## AI Assistance Disclosure
 
-AI assistance was used during this sprint to review requirements, check WCAG colour-contrast calculations and semantic HTML/CSS accessibility best practices, verify REST method safety/idempotency definitions, and review report structure and wording. All live network captures (`nslookup`, `curl`, Wireshark), Postman runs, W3C Validator checks, and Lighthouse audits were executed and verified directly against real outputs.
+AI assistance was used during this sprint to review requirements, check WCAG colour-contrast calculations and semantic HTML/CSS accessibility best practices, verify REST method safety/idempotency definitions, and assist with diagram and report formatting. All live network captures (`nslookup`, `curl`, Wireshark), Postman Collection Runner runs (`27/27` passed), HTML5 validation checks (`html-validate` — 0 errors while `validator.w3.org` was globally offline), and Google Lighthouse audits (`100` Accessibility on GitHub Pages) were executed and verified directly against real outputs.
